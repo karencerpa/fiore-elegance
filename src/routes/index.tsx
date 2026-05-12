@@ -190,7 +190,7 @@ function Index() {
                   Colecciones
                 </p>
                 <h2 className="font-serif text-4xl lg:text-5xl max-w-xl leading-tight">
-                  Una selección curada
+                  Una selección minuciosa
                   <br />
                   para cada ocasión.
                 </h2>
@@ -468,12 +468,8 @@ function Index() {
                     </p>
                     <ul className="space-y-1 text-ivory/85 font-light text-sm">
                       <li className="flex justify-between gap-8">
-                        <span>Lunes a Jueves</span>
-                        <span>10:00–13:30 · 17:00–20:30</span>
-                      </li>
-                      <li className="flex justify-between gap-8">
-                        <span>Viernes</span>
-                        <span className="text-ivory/50">Cerrado</span>
+                        <span>Lunes a Viernes</span>
+                        <span>10:00–13:00 · 17:00–20:30</span>
                       </li>
                       <li className="flex justify-between gap-8">
                         <span>Sábado</span>
@@ -552,9 +548,9 @@ function Index() {
           </div>
           <div>
             <p className="text-[10px] tracking-wider-luxe uppercase text-gold mb-4">Horario</p>
-            <p className="text-sm font-light">L–J · 10:00–13:30 / 17:00–20:30</p>
+            <p className="text-sm font-light">L–V · 10:00–13:00 / 17:00–20:30</p>
             <p className="text-sm font-light">S · 10:00–14:00 / 17:00–20:00</p>
-            <p className="text-sm font-light text-ivory/40 mt-1">V y D cerrado</p>
+            <p className="text-sm font-light text-ivory/40 mt-1">Domingo cerrado</p>
           </div>
         </div>
         <div className="border-t border-ivory/10 py-6 text-center text-[10px] tracking-luxe uppercase text-ivory/40">
